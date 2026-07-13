@@ -84,8 +84,8 @@
                 Building custom AI chatbots, custom websites, high-performance web applications, and premium content systems tailored to scale your brand.
             </p>
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="https://www.socialcreator.com/techshop" target="_blank" class="bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-3 px-8 rounded-xl transition duration-200 shadow-lg shadow-indigo-600/20">
-                    Explore Platform
+                <a href="https://www.socialcreator.com/techshop/?s=314605" target="_blank" class="bg-indigo-600 hover:bg-indigo-500 text-white font-medium py-3 px-8 rounded-xl transition duration-200 shadow-lg shadow-indigo-600/20">
+                    submit message 
                 </a>
                 <button onclick="toggleMessageInterface()" class="bg-gray-900 hover:bg-gray-800 border border-gray-800 text-gray-300 font-medium py-3 px-8 rounded-xl transition duration-200">
                     Get a Quote
@@ -179,7 +179,7 @@
             <div class="p-4 bg-gray-950 border-b border-gray-800 flex items-center justify-between">
                 <div class="flex items-center space-x-2">
                     <span class="w-2 h-2 bg-indigo-500 rounded-full animate-ping"></span>
-                    <h3 class="font-bold text-white text-sm">TechShop Contact System</h3>
+                    <h3 class="font-bold text-white text-sm"></h3>
                 </div>
                 <button onclick="toggleMessageInterface()" class="text-gray-400 hover:text-white transition">
                     <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
