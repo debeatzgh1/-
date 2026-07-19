@@ -69,7 +69,7 @@
                     <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-500"></span>
                 </span>
                 <p class="text-sm md:text-base font-medium text-white">
-                    Experience DeBeatzGH natively. Install our Web App now!
+                    Install the Web App now!
                 </p>
             </div>
             <div class="flex items-center space-x-4">
