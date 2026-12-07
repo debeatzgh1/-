@@ -73,7 +73,7 @@
                 </p>
             </div>
             <div class="flex items-center space-x-4">
-                <a href="https://www.socialcreator.com/techshop/?s=322742" target="_blank" class="bg-white text-indigo-900 hover:bg-indigo-50 text-xs md:text-sm font-semibold py-1.5 px-4 rounded-lg flex items-center transition duration-200">
+                <a href="https://debeatzgh1.github.io/Improve-productivity-with-AI-Web-App-project-/" target="_blank" class="bg-white text-indigo-900 hover:bg-indigo-50 text-xs md:text-sm font-semibold py-1.5 px-4 rounded-lg flex items-center transition duration-200">
                     Install
                     <!-- Arrow Icon linking directly to socialcreator application -->
                     <svg class="w-4 h-4 ml-1.5 transform stroke-2" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M14 5l7 7m0 0l-7 7m7-7H3"></path></svg>
